@@ -17,31 +17,46 @@ import "./App.css";
 const projects = [
   {
     title: "Multimodal Fake News Detection",
-    type: "DEEP LEARNING · FINAL-YEAR PROJECT",
+    type: "DEEP LEARNING · BACHELOR'S FINAL-YEAR PROJECT",
     description:
-      "Exploring Deep Learning approaches combining textual and visual information to detect misleading news.",
-    tech: ["Python", "Deep Learning", "NLP", "Computer Vision"],
+      "Research project proposing a new multimodal Deep Learning architecture combining BERT for text and Vision Transformer (ViT) for images. A Variational Autoencoder (VAE) learns a shared latent representation before real/fake classification.",
+    tech: [
+      "Python",
+      "BERT",
+      "Vision Transformer (ViT)",
+      "VAE",
+      "TensorFlow",
+      "PyTorch",
+      "Transformers",
+      "Google Colab",
+    ],
   },
   {
     title: "EduGuard – Student Early Warning System",
     type: "MACHINE LEARNING",
     description:
-      "A student risk prediction system using Random Forest classification and K-Means clustering.",
-    tech: ["Python", "Scikit-learn", "Pandas", "Machine Learning"],
+      "A student risk prediction system using Random Forest classification and K-Means clustering to identify student risk profiles and support early intervention.",
+    tech: ["Python", "Scikit-learn", "Pandas", "Random Forest", "K-Means"],
+  },
+  {
+    title: "B2PRO – Artisan & Client Marketplace",
+    type: "ANDROID APPLICATION · COLLABORATIVE PROJECT",
+    description:
+      "Collaborative Android application developed with Chaima to connect customers with artisans in Tunisia. Includes service requests, request tracking, real-time messaging, reviews, favorites and a professional equipment marketplace.",
+    tech: [
+      "Java",
+      "Android Studio",
+      "XML",
+      "Firebase Authentication",
+      "Cloud Firestore",
+    ],
   },
   {
     title: "ERP Finance Module",
     type: "WEB DEVELOPMENT · PFA",
     description:
-      "Development of a Finance module for an ERP application with backend services and modern interfaces.",
+      "Development of a Finance module for an ERP application, combining backend services and modern web interfaces.",
     tech: ["Django", "React", "Vite"],
-  },
-  {
-    title: "B2PRO – Service Marketplace",
-    type: "MOBILE APPLICATION",
-    description:
-      "A marketplace concept connecting customers with artisans and professional services.",
-    tech: ["Mobile Development", "Marketplace"],
   },
   {
     title: "System Monitoring & Visualization",
@@ -56,6 +71,20 @@ const projects = [
     description:
       "A collaborative web platform designed to support olive collection cooperative management.",
     tech: ["Spring Boot", "Angular", "Firebase"],
+  },
+  {
+    title: "StudentHub – Student Management App",
+    type: "ANDROID APPLICATION",
+    description:
+      "An Android application helping students manage subjects, academic tasks, profiles and daily university activities.",
+    tech: ["Java", "Android Studio", "XML", "SQLite"],
+  },
+  {
+    title: "Training Center Management System",
+    type: "BACKEND DEVELOPMENT · SUMMER INTERNSHIP",
+    description:
+      "A collaborative application developed during a two-month internship to manage trainee registrations, trainers, training rooms and session schedules. My contribution focused on backend development.",
+    tech: ["Java", "Spring Boot"],
   },
 ];
 
